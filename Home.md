@@ -13,7 +13,7 @@
 
 **Android Wallet:** https://play.google.com/store/apps/details?id=org.ritocoin.aw (screenshots) 
 
-![](https://ritocoin.org/img/ritocoin.png)
+![](https://cdn.discordapp.com/attachments/572437565882368012/577248121940082696/ritocoin_-_Texture.png)
 
 **Ritocoin** is a blockchain software development project designed to experiment with alternative and additional concepts with ideas based on those begun by the Ravencoin project.
 
