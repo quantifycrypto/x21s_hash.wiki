@@ -3,15 +3,28 @@
 
 **Website:** https://ritocoin.org/ 
  
+**Whitepaper:** https://ritocoin.org/docs/whitepaper.pdf
+
+**Stats:** https://stats.ritocoin.org/
+
 **Desktop Wallet:** https://github.com/RitoProject/Ritocoin/releases
 
 **Web Wallet:** https://wallet.ritocoin.org/
 
 **Paper Wallet:** https://paper.ritocoin.org/
 
+**Android Wallet:** https://play.google.com/store/apps/details?id=org.ritocoin.aw (screenshots)
+
+**Reddit:**  https://www.reddit.com/r/ritocoin/
+
+**Medium:** https://medium.com/@ritocoincommunity
+
 **Ritocore and Insight:** https://github.com/traysi/ritocore/
 
-**Android Wallet:** https://play.google.com/store/apps/details?id=org.ritocoin.aw (screenshots) 
+**Explorer**: https://insight.ritocoin.org/
+
+**Community Wallet Address :** jdRbWCgeJ6hJXbPLLvABkydaBWkS73rX8J
+* Explorer : https://insight.ritocoin.org/address/jdRbWCgeJ6hJXbPLLvABkydaBWkS73rX8J
 
 ![](https://cdn.discordapp.com/attachments/572437565882368012/577248121940082696/ritocoin_-_Texture.png)
 
@@ -58,6 +71,18 @@ The developer fund is a key component of fostering a development-oriented commun
 * kryptoshi for the idea of merging the ideas of X22i with X16S.
 
 
+**Mining:** 
+
+CoinCalculators: https://www.coincalculators.io/coin.aspx?crypto=ritocoin-mining-calculator
+
+AMD
+WildRig: https://bitcointalk.org/index.php?topic=5023676.0
+
+NVIDIA:* T-Rex: https://github.com/trexminer/T-Rex/releases
+* Open Source CCMiner: https://github.com/RitoProject/ccminer
+* CryptoDredge: https://github.com/technobyl/CryptoDredge/releases
+
+**Exchanges:** https://www.coingecko.com/en/coins/rito
 
 **Discord:** https://discord.gg/Bueav8s  
 
@@ -74,4 +99,10 @@ The developer fund is a key component of fostering a development-oriented commun
 **Mining Pools:** https://poolexplorer.com/coin/6146
 
 **Provided by the Ritocoin Project:** https://ritocoin.org/
+
+**Assets Explorer:** https://ritocoin.asset-explorer.net/
+
+**Wiki with FAQs:** https://wiki.ritocoin.org/wiki/Main_Page
+
+
 
