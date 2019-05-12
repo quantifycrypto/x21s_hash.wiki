@@ -50,6 +50,14 @@ We believe that the best ideas are discovered when many voices are heard. We des
 
 The developer fund is a key component of fostering a development-oriented community. By setting aside coins from the block reward during the first year, we can offer bounties to give to community members for work they do. This has already borne fruit with the development of the GPL-licensed ccminer for X21S, as well as improved compilation code, algorithm work, explorer code, an android wallet, and website development. We feel that the developer fund will continue to be a valuable tool to motivate the members of the community to invest their time and energy into this project during its early life.
 ***
+**Credits:**
+* Ravencoin for X16R
+* Luke Pighetti for X16S
+* SUQA for X22i
+* Trevali for X21S
+* kryptoshi for the idea of merging the ideas of X22i with X16S.
+
+
 
 **Discord:** https://discord.gg/Bueav8s  
 
