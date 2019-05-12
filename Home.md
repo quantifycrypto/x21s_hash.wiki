@@ -1,4 +1,4 @@
-Welcome to the **Ritocoin Project Wiki**
+**Ritocoin Project Wiki**
 
 
 **Website:** https://ritocoin.org/ 
